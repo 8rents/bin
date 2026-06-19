@@ -1,6 +1,6 @@
-# `~/bin` - Android Shell Scripts
+# `~/bin` - Shell Scripts
 
-> *User scripts in the shells path*
+> *User shell scripts in my path*
 
 ---
 
